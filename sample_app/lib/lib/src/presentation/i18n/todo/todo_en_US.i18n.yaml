@@ -1,0 +1,46 @@
+confirmMessage: Are you sure you want to ${action}?
+signOut: Sign Out
+cancel: Cancel
+delete: Delete
+save: Save
+select: Select
+clear: Clear
+retry: Retry
+notSet: Not set
+todoList:
+  title: "TODO List"
+  empty: "No TODOs yet"
+  dueDateLabel: "Due: ${date}"
+  addTitle: "Add TODO"
+  deleteDialog:
+    title: "Delete Confirmation"
+    message: "Do you want to delete this TODO?"
+  deleteError:
+    network: "A network error occurred while deleting the TODO"
+    notFound: "The TODO to be deleted was not found"
+  error:
+    unexpected: "An unexpected error occurred"
+todoDetail:
+  title: "TODO Details"
+  editTitle: "Edit TODO"
+  errorLoading: "Failed to load details"
+  completionLabel: "Completed"
+  dueDateLabel: "Due Date"
+  createdAtLabel: "Created At"
+  updatedAtLabel: "Updated At"
+  loadFailure: "Failed to load details: ${cause}"
+todoEditor:
+  titleLabel: "Title"
+  titleHint: "e.g. Go shopping"
+  descriptionLabel: "Description"
+  descriptionHint: "Enter details (optional)"
+  dueDateLabel: "Due: ${date}"
+navigation:
+  missingTodoId: "TODO ID is not provided"
+error:
+  create:
+    invalidInput: "Invalid input: ${details}"
+    alreadyExists: "The TODO already exists"
+    notFound: "The TODO was not found"
+    network: "A network error occurred"
+    unknown: "An unknown error occurred"

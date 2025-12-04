@@ -1,0 +1,18 @@
+signIn:
+  title: "Sign in"
+  retry: "Retry"
+  emailField:
+    label: "Email"
+    requiredError: "Enter your email"
+    invalidError: "Invalid email address"
+  passwordField:
+    label: "Password"
+    requiredError: "Enter your password"
+    tooShortError: "Password is too short"
+  submitButton:
+    idle: "Sign in"
+    loading: "Signing in..."
+  demoNotice: "This demo uses a mock API client that always returns the same response."
+  signedInPanel:
+    heading: "Signed in as"
+    goToListCta: "Go to todo list"

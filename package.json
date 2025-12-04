@@ -1,0 +1,24 @@
+{
+  "name": "flutter_tutorial",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build",
+    "dev": "slidev --open",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.10.1",
+    "@slidev/theme-apple-basic": "^0.25.1",
+    "@slidev/theme-default": "^0.25.0",
+    "@slidev/theme-seriph": "latest",
+    "mermaid": "^11.12.1",
+    "slidev-theme-penguin": "^2.3.1",
+    "slidev-theme-vuetiful": "^0.3.1",
+    "vue": "^3.5.25"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.3.8",
+    "playwright-chromium": "^1.57.0"
+  }
+}

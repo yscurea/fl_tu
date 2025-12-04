@@ -1,0 +1,85 @@
+/* Global Slidev color adjustments for light/dark themes */
+
+:root {
+    --slide-bg: #ffffff;
+    --slide-fg: #0f172a;
+    /* slate-900 */
+    --muted-fg: #334155;
+    /* slate-700 */
+    --link: #2563eb;
+    /* blue-600 */
+    --link-hover: #1d4ed8;
+    /* blue-700 */
+    --border: rgba(0, 0, 0, 0.06);
+    --code-bg: rgba(17, 24, 39, 0.05);
+    --code-border: rgba(17, 24, 39, 0.08);
+    --divider: rgba(0, 0, 0, 0.06);
+}
+
+.dark {
+    --slide-bg: #0b1220;
+    /* deep navy-ish dark */
+    --slide-fg: #e5e7eb;
+    /* neutral-200 */
+    --muted-fg: #9ca3af;
+    /* neutral-400 */
+    --link: #60a5fa;
+    /* blue-400 */
+    --link-hover: #93c5fd;
+    /* blue-300 */
+    --border: rgba(255, 255, 255, 0.12);
+    --code-bg: rgba(255, 255, 255, 0.06);
+    --code-border: rgba(255, 255, 255, 0.12);
+    --divider: rgba(255, 255, 255, 0.12);
+}
+
+/* Base slide background and text color */
+.slidev-slide {
+    background-color: var(--slide-bg);
+    color: var(--slide-fg);
+}
+
+/* Links */
+.slidev-slide a {
+    color: var(--link);
+}
+
+.slidev-slide a:hover {
+    color: var(--link-hover);
+}
+
+/* Horizontal rules (including custom section divider) */
+.slidev-slide hr {
+    border: 0;
+    border-top: 2px solid var(--divider);
+    margin: 0.75rem 0;
+}
+
+/* Code blocks */
+.slidev-slide code,
+.slidev-slide pre {
+    background: var(--code-bg);
+    border: 1px solid var(--code-border);
+    border-radius: 8px;
+}
+
+.slidev-slide pre {
+    padding: 0.75rem 1rem;
+}
+
+/* Tables and blockquotes for better contrast */
+.slidev-slide table th,
+.slidev-slide table td {
+    border-color: var(--border);
+}
+
+.slidev-slide blockquote {
+    border-left: 4px solid var(--border);
+    color: var(--muted-fg);
+}
+
+/* Selection color */
+.slidev-slide ::selection {
+    background: rgba(99, 102, 241, 0.35);
+    color: inherit;
+}

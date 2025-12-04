@@ -1,0 +1,46 @@
+confirmMessage: 本当に${action}しますか？
+signOut: ログアウト
+cancel: キャンセル
+delete: 削除
+save: 保存
+select: 選択
+clear: クリア
+retry: 再試行
+notSet: 未設定
+todoList:
+  title: "TODO一覧"
+  empty: "TODOが登録されていません"
+  dueDateLabel: "期限: ${date}"
+  addTitle: "TODOを追加"
+  deleteDialog:
+    title: "削除確認"
+    message: "TODOを削除しますか？"
+  deleteError:
+    network: "TODOの削除中にネットワークエラーが発生しました"
+    notFound: "削除対象のTODOが見つかりませんでした"
+  error:
+    unexpected: "予期しないエラーが発生しました"
+todoDetail:
+  title: "TODO詳細"
+  editTitle: "TODOを編集"
+  errorLoading: "詳細の取得に失敗しました"
+  completionLabel: "完了"
+  dueDateLabel: "期限"
+  createdAtLabel: "作成日時"
+  updatedAtLabel: "更新日時"
+  loadFailure: "詳細の取得に失敗しました: ${cause}"
+todoEditor:
+  titleLabel: "タイトル"
+  titleHint: "例: 買い物に行く"
+  descriptionLabel: "説明"
+  descriptionHint: "詳細を入力 (任意)"
+  dueDateLabel: "期限: ${date}"
+navigation:
+  missingTodoId: "TODO ID が指定されていません"
+error:
+  create:
+    invalidInput: "無効な入力: ${details}"
+    alreadyExists: "そのTODOは既に存在します"
+    notFound: "TODOが見つかりません"
+    network: "ネットワークエラーが発生しました"
+    unknown: "不明なエラーが発生しました"

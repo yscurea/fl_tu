@@ -1,0 +1,18 @@
+signIn:
+  title: "サインイン"
+  retry: "再試行"
+  emailField:
+    label: "メールアドレス"
+    requiredError: "メールアドレスを入力してください"
+    invalidError: "正しいメールアドレスの形式で入力してください"
+  passwordField:
+    label: "パスワード"
+    requiredError: "パスワードを入力してください"
+    tooShortError: "パスワードが短すぎます"
+  submitButton:
+    idle: "サインイン"
+    loading: "サインイン中..."
+  demoNotice: "デモ用の固定レスポンスを返す API クライアントを使用しています。"
+  signedInPanel:
+    heading: "サインイン中のアカウント"
+    goToListCta: "TODO一覧へ"
